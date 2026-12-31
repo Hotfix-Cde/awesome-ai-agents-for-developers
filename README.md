@@ -31,6 +31,7 @@ Agent skills are modular, self-contained packages that extend an agent's capabil
 ## 📚 Learning Resources
 - **[AI Agent Roadmap 2026](https://github.com/topics/ai-agents)** - A visual guide to mastering AI agents.
 - **[Agentic Design Patterns](https://github.com/topics/agentic-design-patterns)** - Best practices for building reliable agentic systems.
+- **[Checking agent booking confirmations](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/n8n-neomundi-reservations)** - Compares booking confirmations from an n8n workflow with the underlying reservation records and provides the fixtures for replay.
 
 ---
 
